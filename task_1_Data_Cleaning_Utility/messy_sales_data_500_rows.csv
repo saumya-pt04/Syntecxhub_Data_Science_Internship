@@ -1,0 +1,501 @@
+Order ID ,Customer_Name,  Email Address,Order Date,Total Amount ($),Region ,order-status,Product Category
+1201.0,  Michael Roberts ,MICHAEL.ROBERTS@MAIL.COM,"April 29, 2025",$191.75,EAST,Cancelled,Headphones
+1001.0,Hannah Smith, hannah.smith@gmail.com ,2024-09-07,  1044.37 ,North,Completed,
+1033.0,Mia Prince,,04-11-2024,$661.65,North,Pending,Monitor
+1366.0,,evan.miller@company.org,29/11/2024,131.00,West,Processing,Headphones
+1330.0,Zack Scott,,2024-03-27,60,South,Cancelled,Mouse
+1413.0,Pamela Rogers,PAMELA.ROGERS@EXAMPLE.COM,2025-10-16,$205.81,north,Pending ,Keyboard
+1082.0,kevin kapoor,kevin.kapoor@company.org,2024/11/02,,East,Completed,Printer
+1309.0,Priya Anderson,priya.anderson@outlook.com,2024-05-01,  326.72 ,East,,Monitor
+1364.0,Rohan Wright,rohan.wright@outlook.com,"September 11, 2025",231.56,West,COMPLETED,Printer
+1461.0,priya anderson,,2024-12-21,1748,west,cancelled,Laptop
+1451.0,PRIYA ISAAC,,2024-03-31,108.86,  North ,Completed,Mouse
+1136.0,zack white,zack.white@example.com,2025/01/26,  167.42 ,East,Pending,Headphones
+1378.0,  Fiona Scott ,fiona.scott@outlook.com,"June 18, 2024",159.91,West,PROCESSING,Keyboard
+1376.0,Yara White,yara.white@gmail.com,invalid_date,invalid,  West ,Pending,Tablet
+1094.0,,alice.smith@gmail.com,2025/04/19,269.65,South,Cancelled,Printer
+1269.0,Ursula Isaac,ursula.isaac@example.com,2024-11-29,  748.07 ,  West ,Completed,Monitor
+1026.0,Evan Brown,evan.brown@example.com,2024-09-10,"$2,004.80",west,Pending,Laptop
+1163.0,Charlie Johnson,CHARLIE.JOHNSON@MAIL.COM,2025/11/10,56.12,  East ,Completed,Mouse
+1222.0,Quentin Gallagher ,quentin.gallagher@outlook.com,28/05/2025,314.33,South,Pending,Headphones
+1020.0,Alice Stark,alice.stark@gmail.com,03/08/2024,68.47,South,pending,Mouse
+1073.0,Xavier Darling,xavier.darling@outlook.com,2024/03/19,$246.78,East,Completed,Printer
+1097.0,pamela isaac,pamela.isaac@gmail.com,"May 27, 2024",$1881.01,South,Cancelled,Laptop
+1370.0,Mia Darling,mia.darling@example.com,03-09-2024,471.38,north,Pending,Tablet
+1062.0,Victor Gallagher,victor.gallagher@company.org,2025-11-10,51,West,Completed,Mouse
+1198.0,Pamela Vance,pamela.vance@mail.com,2024-04-19,1043,NORTH,COMPLETED,Smartphone
+1210.0,Vikram Palmer ,vikram.palmer@mail.com,"September 13, 2024",956,South,Processing,Laptop
+1456.0,Sneha Nair,sneha.nair@example.com,2025-11-28,$918.41,  North ,Cancelled,Monitor
+1044.0,elijah prince,elijah.prince@company.org,"May 23, 2025",$176.27,East,pending,Keyboard
+1168.0,Xavier Taylor,xavier.taylor@example.com,"April 09, 2024",181.69,East,cancelled,Monitor
+1143.0,Oscar Hart,OSCAR.HART@OUTLOOK.COM,"March 16, 2024","$1,319.31",North,  Pending ,Laptop
+1051.0,Vikram Kapoor,vikram.kapoor@outlook.com,2025-12-03,$155.28,South,cancelled,Smartwatch
+1232.0,Rohan Kapoor,rohan.kapoor@gmail.com,19/10/2024,  464.98 ,,Processing,Tablet
+1435.0,aarav thomas,aarav.thomas@outlook.com,2025/07/02,387.61,WEST,Pending,Headphones
+1399.0,Ian Tarantino,ian.tarantino@example.com,04/12/2025,$276.72,East,cancelled,Headphones
+,,,,,,,
+1458.0,Kevin Johnson ,kevin.johnson@company.org,"Dec 26, 2024","$1,725.45",North,Completed,Laptop
+1412.0,ROHAN VERMA,rohan.verma@company.org,03/02/2025,$65.35,South,  Completed ,Keyboard
+1025.0,  Zack Smith ,zack.smith@example.com,20/10/2025,$207.23,,Cancelled,Smartwatch
+1085.0,Tony Rogers,,"December 07, 2025",70.18,East,  Processing ,Mouse
+1341.0,Kevin Johnson,KEVIN.JOHNSON@EXAMPLE.COM,2025-05-08,188.70,EAST,Pending,Keyboard
+1049.0,Ian Simone ,ian.simone@example.com,2025-07-21,$806.05,SOUTH,Completed,Monitor
+1436.0,julia white, julia.white@gmail.com ,"April 26, 2024",437,West ,pending,Tablet
+1154.0,tony scott,tony.scott@mail.com,"June 13, 2025",  2391.40 ,west,pending,Laptop
+1132.0,AARAV WHITE,aarav.white@example.com,"May 25, 2024",$348.29,west,Cancelled,Smartphone
+1108.0,Sneha Scott,sneha.scott@outlook.com,2024-04-19,"$2,692.53",WEST,Cancelled,Laptop
+1394.0,Kevin Gallagher ,KEVIN.GALLAGHER@COMPANY.ORG,09-19-2024,$877.68,East,Pending,Laptop
+1206.0,Rohan Curtis, rohan.curtis@company.org ,2024/06/30,,West,  Cancelled ,Smartwatch
+1089.0,Mia Kapoor,mia.kapoor@outlook.com,2025-06-11,$802.33,South,Pending,Tablet
+1360.0,Oscar Anderson,OSCAR.ANDERSON@OUTLOOK.COM,"December 14, 2024",112.27,West,  Processing ,Mouse
+1125.0,tony simone,,13/09/2025,$465.99,South,Completed,Tablet
+1235.0,,SOPHIA.THOMAS@OUTLOOK.COM,23/02/2025,1213.90,South,Pending,Laptop
+1444.0,,,01-11-2024,$946.13,East,Completed,Laptop
+1059.0,Laura White,,"July 31, 2025",  446.94 ,  East ,Cancelled,Smartwatch
+1334.0,Kevin Darling ,kevin.darling@example.com,09-08-2025,,North,Completed,Smartphone
+1002.0,kevin nair,kevin.nair@gmail.com,2024-10-11,26.75,EAST,CANCELLED,Mouse
+1278.0,Oscar Thomas,oscar.thomas@gmail.com,"October 22, 2024","$1,011.51",,pending,Laptop
+1395.0,Ursula Vance,URSULA.VANCE@COMPANY.ORG,05/07/2025,"$1,028.88",North,  Cancelled ,Smartphone
+1091.0,Pamela Gallagher,pamela.gallagher@company.org,02/04/2025,23.98,NORTH,Pending,Mouse
+1276.0,Evan Scott,evan.scott@outlook.com,2024-03-30,$143.81,North,completed,Headphones
+1402.0,Yara Hart,yara.hart@gmail.com,2024-04-25,  820.43 ,North,Processing,Monitor
+1261.0,Sneha Thomas,SNEHA.THOMAS@OUTLOOK.COM,"February 17, 2025",$894.14,West,Cancelled,Smartphone
+1187.0,, kevin.darling@company.org ,2024/05/01,930,,Processing,Tablet
+1383.0,Rohan Isaac,rohan.isaac@company.org,11/05/2025,$683.17,West ,COMPLETED,Smartphone
+1043.0,Steve Hart,steve.hart@example.com,03-28-2025,149.59,East,Cancelled,Keyboard
+1047.0,Tony Mehta,tony.mehta@example.com,2024-05-23,1339.17,North,Pending,Laptop
+1220.0,Vikram Palmer,vikram.palmer@outlook.com,"December 07, 2025",$954.75,West,  Completed ,Smartphone
+,,,,,,,
+1403.0,Mia White,mia.white@example.com,2024-12-30,277.70,,Pending,Smartwatch
+1379.0,Alice Hart,alice.hart@outlook.com,2024-01-02,672,West,Cancelled,Tablet
+1055.0,nina verma,nina.verma@outlook.com,2025-04-09,$50.84,  North ,Pending,Mouse
+1078.0,Tony Anderson,tony.anderson@example.com,2025-12-06,319.50,east,  Cancelled ,Smartwatch
+1248.0,  Zack Wright , zack.wright@company.org ,2024/04/21,494.67,North,  Pending ,Tablet
+1208.0,Fiona Nair,fiona.nair@mail.com,"June 13, 2025",,,Completed,Keyboard
+1239.0,VICTOR SHARMA,victor.sharma@outlook.com,2025/08/05,"$2,447.29",  East ,  Processing ,Laptop
+1171.0,olivia simone,olivia.simone@mail.com,2024/08/02,  158.89 ,South ,Pending,Keyboard
+1020.0,Alice Stark,alice.stark@gmail.com,03/08/2024,68.47,South,pending,Mouse
+1086.0,Nina Scott,nina.scott@company.org,,51.77,South,pending,Keyboard
+1158.0,Alice Brown,alice.brown@company.org,"July 23, 2024",2573,South,completed,Laptop
+1416.0,Laura Rogers,laura.rogers@example.com,2024-11-13,,South,Completed,Headphones
+1310.0,pamela taylor,pamela.taylor@mail.com,2025/01/13,161.15,East ,processing,Smartwatch
+1371.0,vikram wright,vikram.wright@gmail.com,2024/01/19,,South,Completed,Smartwatch
+1390.0,  Kevin Curtis ,KEVIN.CURTIS@OUTLOOK.COM,13/12/2025,  115.52 ,SOUTH,Completed,Headphones
+1138.0,Kevin Miller ,kevin.miller@mail.com,2025-11-03,  426.51 ,NORTH,Pending,Printer
+1318.0,ian stark,ian.stark@mail.com,19/06/2025,  1857.09 ,North,Processing,Laptop
+1463.0,George Tarantino,george.tarantino@gmail.com,2025-09-03,$811.03,south,Pending,Tablet
+1369.0,Oscar Miller,oscar.miller@mail.com,2024-06-20,$143.07,south,  Processing ,Printer
+1166.0,Mia Prince,mia.prince@example.com,10-20-2025,  439.54 ,South,Processing,Printer
+1440.0,Aarav Beesly ,aarav.beesly@example.com,2025-02-28,1022.09,East,Processing,Laptop
+1229.0,Rachel Roberts,RACHEL.ROBERTS@MAIL.COM,2024-04-19,2301.14,east,Pending,Laptop
+1359.0,RACHEL SCOTT, rachel.scott@company.org ,TBD,"$2,317.16",EAST,Processing ,Laptop
+1159.0,Emma Sharma,emma.sharma@outlook.com,TBD,,West,pending,Smartwatch
+1140.0,Julia Roberts,julia.roberts@example.com,06-22-2025,$710.95,West,Cancelled,Smartphone
+1033.0,Mia Prince,,04-11-2024,$661.65,North,Pending,Monitor
+1353.0,Alice Darling,alice.darling@example.com,16/03/2024,$146.08,south,,Printer
+1203.0,Ananya Roberts,ananya.roberts@mail.com,"October 17, 2025",63.51,WEST,Completed,Mouse
+1300.0,liam anderson,liam.anderson@company.org,07-03-2024,,south,Processing,Printer
+1452.0,Ian Anderson,ian.anderson@example.com,2024-05-09,  311.09 ,west,Completed,Headphones
+1262.0,,,2025-07-21,$794.66,  West ,Cancelled,Tablet
+1131.0,xavier white,XAVIER.WHITE@MAIL.COM,"July 13, 2025",$295.94,North,cancelled,Monitor
+1233.0,michael anderson,michael.anderson@example.com,2024-09-13,,north,Cancelled,Headphones
+1414.0,Ian Mehta ,ian.mehta@company.org,2024-10-28,"$2,014.51",East,Cancelled,Laptop
+1075.0,pamela white,,2025/01/04,,North,Processing ,Mouse
+1381.0,ALICE VERMA,,TBD,$347.15,West,Cancelled ,Smartwatch
+,,,,,,,
+1382.0,ian smith,IAN.SMITH@COMPANY.ORG,05-05-2024,210,South,Processing,Keyboard
+1217.0,Elijah Palmer,elijah.palmer@company.org,25/07/2025,1142.91,west,  Processing ,Smartphone
+1182.0,ELIJAH DARLING,elijah.darling@gmail.com,2025-03-14,$43.31,West,Cancelled,Mouse
+1259.0,Ananya Wright ,,"October 10, 2024",45,EAST,Processing,Mouse
+1173.0,Olivia Isaac,olivia.isaac@company.org,2025-02-02,$160.12,West,Cancelled ,Keyboard
+1118.0,ROHAN LEE,rohan.lee@mail.com,"August 02, 2024",114.02,West,PENDING,Mouse
+1197.0,Quentin Beesly,quentin.beesly@gmail.com,05/04/2024,$23.74,West,  Pending ,Mouse
+1084.0,diana curtis,diana.curtis@company.org,2024/07/31,$372.23,South,Cancelled,Smartwatch
+1080.0,DIANA PRINCE,diana.prince@gmail.com,2025/05/21,$257.16,North,cancelled,Smartwatch
+1362.0,Rohan Stark ,,2024-06-24,  171.05 ,West,Pending,Printer
+1344.0,Rohan Johnson,rohan.johnson@mail.com,"January 21, 2024",  37.02 ,EAST,Pending,Mouse
+1288.0,Oscar Stark,OSCAR.STARK@MAIL.COM,2024-08-02,767,North,PROCESSING,Smartphone
+1408.0,Liam Nair,liam.nair@example.com,2024-11-07,47.26,West,Completed,Mouse
+1234.0,Julia Hart,julia.hart@mail.com,"July 02, 2024","$1,581.12",,Pending,Laptop
+1406.0,Victor Nair,victor.nair@company.org,09/01/2024,$80.03,West,pending,Keyboard
+1162.0,Elijah White,,"April 02, 2024","$1,095.92",east,Processing ,Smartphone
+1270.0,Michael Sharma,michael.sharma@mail.com,2024/02/02,"$1,289.27",West,PENDING,Laptop
+1268.0,Diana Darling,diana.darling@gmail.com,02/08/2024,  85.93 ,West,  Completed ,Mouse
+1036.0,Aarav Sharma,aarav.sharma@gmail.com,2025-11-17,159,east,PROCESSING,Headphones
+1331.0,Priya Lee ,priya.lee@example.com,2025-01-16,$241.79,North,Completed,Printer
+1354.0,George Smith ,george.smith@mail.com,2025/01/23,$672.22,West,cancelled,Smartphone
+1237.0,Aarav Simone,aarav.simone@mail.com,2025-09-18,494.88,East,Cancelled,Printer
+1298.0,Yara Patel,yara.patel@company.org,"April 10, 2024","$1,059.95",West,Cancelled,Smartphone
+1141.0,Wendy Isaac,wendy.isaac@company.org,28/06/2024,50,  West ,Completed,Keyboard
+1375.0,Tony Roberts, tony.roberts@company.org ,2024-06-28,$266.81,West,pending,Smartwatch
+1396.0,kevin kapoor,kevin.kapoor@outlook.com,03-26-2024,"$1,046.18",South,Cancelled ,Tablet
+1439.0,,aarav.simone@mail.com,2025/04/10,515.12,North,Processing,Smartphone
+1021.0,  Vikram Wright ,vikram.wright@outlook.com,02-28-2025,733.13,West,  Completed ,Monitor
+1398.0,Hannah Palmer,hannah.palmer@company.org,2024/11/09,$165.86,East,  Completed ,Smartwatch
+1388.0,  Elijah Thomas ,elijah.thomas@mail.com,2025-05-21,  252.93 ,SOUTH,PENDING,Tablet
+1191.0,Noah Mehta,noah.mehta@gmail.com,2024-07-12,"$1,913.77",North,pending,Laptop
+1123.0,ian thomas,IAN.THOMAS@EXAMPLE.COM,22/08/2024,413.52,East,pending,Smartphone
+1092.0,Liam Mehta,,2025-07-31,$442.93,,COMPLETED,Smartwatch
+1460.0,priya darling,priya.darling@mail.com,2024-04-01,,West ,Pending,Tablet
+1207.0,STEVE THOMAS,steve.thomas@company.org,2024/01/09,574.54,NORTH,Cancelled,Smartwatch
+1453.0,Pamela Simone,pamela.simone@example.com,"Mar 17, 2024",1146,WEST,Pending,Laptop
+1238.0,STEVE SCOTT,steve.scott@example.com,2024-05-01,"$1,111.22",West,Cancelled,Smartphone
+1459.0,noah tarantino, noah.tarantino@outlook.com ,16/09/2024,"$2,438.27",  East ,Processing,Laptop
+1177.0,SNEHA BROWN,sneha.brown@gmail.com,2025-10-29,$132.94,north,pending,Printer
+1213.0,Yara Vance,yara.vance@mail.com,09-13-2024,459.18,West,Pending,Smartwatch
+1046.0,Zack Darling,ZACK.DARLING@EXAMPLE.COM,2025-02-08,149.44,,Cancelled,Printer
+1420.0,Tony Rogers,TONY.ROGERS@GMAIL.COM,2024-04-16,$437.63,NORTH,PENDING,Smartwatch
+1470.0,Evan Thomas,,2025/04/28,  247.37 ,East,Cancelled,Headphones
+1286.0,Noah Patel,noah.patel@gmail.com,"December 02, 2025",159,North,CANCELLED,Keyboard
+1432.0,  Steve Verma , steve.verma@mail.com ,06/08/2025,  545.36 ,North,processing,Smartphone
+1325.0,LIAM BROWN,liam.brown@example.com,11/12/2024,$272.93,,CANCELLED,Monitor
+1166.0,Mia Prince,mia.prince@example.com,10-20-2025,  439.54 ,South,Processing,Printer
+1418.0,JULIA BEESLY,,2025/07/10,  149.23 ,North,Completed,Printer
+1373.0,Oscar Verma,oscar.verma@company.org,2024-11-25,835.70,South,  Pending ,Laptop
+1290.0,Michael Rogers ,michael.rogers@mail.com,2025-07-04,  1316.66 ,West,Pending,Smartphone
+1390.0,  Kevin Curtis ,KEVIN.CURTIS@OUTLOOK.COM,13/12/2025,  115.52 ,SOUTH,Completed,Headphones
+1241.0,Tony Patel,TONY.PATEL@EXAMPLE.COM,05/10/2024,540.98,East,Cancelled,Smartwatch
+1102.0,Laura Miller ,laura.miller@example.com,2025-06-20,$657.23,East,Processing,Monitor
+1445.0,URSULA CURTIS,ursula.curtis@mail.com,"March 26, 2024",136.33,North,Cancelled,Headphones
+1328.0,Xavier Smith,XAVIER.SMITH@OUTLOOK.COM,"May 29, 2024",$477.46,East,Pending,Printer
+1076.0,Olivia Palmer,,19/03/2025,2445.92,East,  Cancelled ,Laptop
+1400.0,Oscar Stark,oscar.stark@example.com,08/11/2024,112.20,north,Completed,Mouse
+1064.0,julia hart,julia.hart@mail.com,"December 10, 2025",$299.63,east,Pending ,Headphones
+1469.0,Wendy Curtis,wendy.curtis@outlook.com,2025-04-14,  168.79 ,South,Processing,Headphones
+1410.0,Michael Taylor,michael.taylor@example.com,03-17-2024,49.67,South,Pending,Mouse
+1320.0,Alice Hart,ALICE.HART@OUTLOOK.COM,2025/04/16,  265.34 ,,PROCESSING,Smartwatch
+1004.0,Olivia Isaac,olivia.isaac@gmail.com,2024-02-27,2390.60,North,Cancelled,Laptop
+1034.0,QUENTIN SCOTT,quentin.scott@outlook.com,27/04/2024,  367.03 ,North,Cancelled,Headphones
+1240.0,Emma Stark,emma.stark@company.org,2025-11-25,107.49,EAST,Cancelled,Printer
+1120.0,liam green,liam.green@gmail.com,"Apr 10, 2025",  81.92 ,NORTH,processing,Mouse
+1244.0,Steve Beesly,steve.beesly@mail.com,2024-03-13,$77.17,North,Completed,Mouse
+1351.0,xavier johnson, xavier.johnson@company.org ,2025/08/23,60.63,North,Pending ,Headphones
+1326.0,  Hannah Miller ,hannah.miller@company.org,"September 16, 2025","$1,205.97",North,  Completed ,Smartphone
+1133.0,Ursula Kapoor,URSULA.KAPOOR@GMAIL.COM,21/11/2024,$237.51,North,Pending,Monitor
+1146.0,George Gallagher,,08/07/2025,  606.27 ,West ,Processing,Monitor
+1396.0,kevin kapoor,kevin.kapoor@outlook.com,03-26-2024,"$1,046.18",South,Cancelled ,Tablet
+1109.0,Ursula Rogers,ursula.rogers@outlook.com,"August 12, 2025",  58.25 ,West,Pending,Mouse
+1306.0,ursula mehta,ursula.mehta@example.com,10-07-2024,346.12,,COMPLETED,Smartwatch
+1386.0,Fiona Lee,FIONA.LEE@EXAMPLE.COM,"December 14, 2024",$753.36,East,Cancelled ,Monitor
+1074.0,Michael Lee,michael.lee@mail.com,16/03/2024,  598.69 ,east,Completed,Smartwatch
+1442.0,ELIJAH VERMA,elijah.verma@example.com,TBD,,East,pending,Headphones
+1434.0,Bob Nair,bob.nair@gmail.com,2024/09/15,$455.91,North,  Processing ,Smartphone
+1342.0,rachel nair,rachel.nair@mail.com,17/09/2025,$116.65,East ,Processing,
+1263.0,  Sneha Taylor ,,2024-02-07,$105.59,,Processing ,Mouse
+1015.0,Quentin Hart,QUENTIN.HART@OUTLOOK.COM,"July 18, 2025",$103.87,South,Cancelled,Printer
+1110.0,Aarav White,,2025-10-10,153,West,Processing,Keyboard
+1112.0,Sophia Roberts,sophia.roberts@gmail.com,26/01/2024,$106.12,,Pending,Keyboard
+1387.0,Ian Isaac,ian.isaac@example.com,2025-02-08,  271.64 ,EAST,processing,Smartwatch
+1337.0,diana scott,diana.scott@outlook.com,05-29-2025,,North,,Smartphone
+1088.0,CHARLIE JOHNSON,charlie.johnson@gmail.com,,free,  South ,Processing,Mouse
+1297.0,Diana Beesly,diana.beesly@mail.com,2024/08/28,"$1,301.43",East,Pending,Smartphone
+1216.0,FIONA ANDERSON, fiona.anderson@example.com ,2025/01/04,940,NORTH,Cancelled,Tablet
+1152.0,nina isaac,NINA.ISAAC@MAIL.COM,2025-11-24,  661.95 ,North,pending,Tablet
+1068.0,Liam Beesly,liam.beesly@mail.com,25/10/2024,42.66,North,Cancelled,
+1087.0,Vikram Thomas,vikram.thomas@mail.com,2024-10-21,"$2,606.67",South,  Completed ,Laptop
+1322.0,Priya Mehta,PRIYA.MEHTA@OUTLOOK.COM,2025/08/15,$499.61,West,Processing,Printer
+1336.0,mia mehta,mia.mehta@outlook.com,08-26-2024,$77.21,WEST,  Completed ,Mouse
+1007.0,James Patel ,,2024-01-20,  116.05 ,East,  Pending ,Mouse
+1032.0,VIKRAM LEE,vikram.lee@example.com,14/02/2025,  1018.63 ,East,Pending,Laptop
+1236.0,Kevin Rogers,kevin.rogers@company.org,2025/11/07,170.97,  East ,COMPLETED,Printer
+1347.0,priya wright,priya.wright@mail.com,2024-07-20,,North,Completed,Keyboard
+1230.0,yara white,yara.white@outlook.com,2024-05-20,205,  North ,Processing,Monitor
+1251.0,Sneha Nair,sneha.nair@mail.com,2024-03-27,  974.14 ,west,Processing,Tablet
+1465.0,ELIJAH ROGERS,elijah.rogers@example.com,2025-02-06,1672,,Completed,Laptop
+1332.0,ELIJAH CURTIS,ELIJAH.CURTIS@OUTLOOK.COM,"June 16, 2025",660.63,East,pending,Smartphone
+1267.0,tony vance, tony.vance@outlook.com ,2024/01/05,270.48,north,Pending,Monitor
+1111.0,George Beesly,GEORGE.BEESLY@GMAIL.COM,2024/06/19,1882.76,West ,Cancelled ,Laptop
+1365.0,mia nair,mia.nair@outlook.com,01-28-2025,$291.47,North,Pending,Headphones
+1305.0,Diana Beesly ,diana.beesly@gmail.com,19/07/2025,119,  South ,Processing,Mouse
+1197.0,Quentin Beesly,quentin.beesly@gmail.com,05/04/2024,$23.74,West,  Pending ,Mouse
+1053.0,olivia prince,olivia.prince@company.org,2025/07/29,  751.89 ,  West ,Completed ,Smartphone
+1058.0,Zack Gallagher,zack.gallagher@outlook.com,"November 13, 2024",$436.46,North,  Pending ,Monitor
+1404.0,Vikram Kapoor,vikram.kapoor@gmail.com,02/11/2024,,west,Processing,Headphones
+1114.0,nina green,nina.green@example.com,2025-08-14,$174.78,West,Processing,Printer
+1218.0,, ursula.darling@outlook.com ,,84.97,South,,Mouse
+1437.0,Michael Johnson,michael.johnson@gmail.com,2025-01-07,  122.91 ,west,Processing,Keyboard
+1005.0,Xavier Isaac,xavier.isaac@mail.com,05/06/2025,"$2,508.32",SOUTH,Processing,Laptop
+1127.0,Nina Roberts, nina.roberts@company.org ,30/11/2024,,South,,Smartphone
+1226.0,Sneha Gallagher,sneha.gallagher@mail.com,22/07/2024,389,North,Cancelled,Smartwatch
+1157.0,ANANYA ROBERTS,ananya.roberts@gmail.com,"July 03, 2024",error,North,Cancelled,Smartwatch
+1319.0,  Zack Brown ,zack.brown@example.com,03-02-2025,86,west,,Keyboard
+1272.0,Emma Kapoor,emma.kapoor@outlook.com,"December 14, 2025",$357.74,north,Processing ,Smartwatch
+1376.0,Yara White,yara.white@gmail.com,invalid_date,invalid,  West ,Pending,Tablet
+1346.0,Priya Prince,,"March 18, 2025",447,West,,Tablet
+1301.0,tony nair,tony.nair@outlook.com,11-22-2024,  997.32 ,EAST,Pending,Smartphone
+1077.0,FIONA HART,fiona.hart@company.org,2025-08-17,111.89,North,cancelled,Mouse
+1464.0,Emma Taylor,emma.taylor@gmail.com,05-30-2025,68.86,West ,Processing,Mouse
+1151.0,Rachel Darling,rachel.darling@outlook.com,01/06/2025,"$1,049.29",,Pending ,Smartphone
+1368.0,NINA TAYLOR,nina.taylor@example.com,"October 12, 2025",$729.68,North,COMPLETED,Smartphone
+1070.0,Charlie Patel,CHARLIE.PATEL@GMAIL.COM,11/06/2025,$289.36,South,  Completed ,Printer
+1009.0,Evan Beesly,EVAN.BEESLY@GMAIL.COM,16/11/2025,$152.92,West,PROCESSING,Printer
+1215.0,Evan Brown,evan.brown@mail.com,07-01-2024,$262.43,North,processing,Monitor
+1296.0,Liam Prince,liam.prince@outlook.com,26/09/2024,755.25,East,Completed,Tablet
+1303.0,Fiona Kapoor,fiona.kapoor@mail.com,2024-08-29,473.17,East,Completed,Printer
+1434.0,Bob Nair,bob.nair@gmail.com,2024/09/15,$455.91,North,  Processing ,Smartphone
+1304.0,Rachel Taylor,rachel.taylor@outlook.com,09-17-2024,1729.75,North,Processing,Laptop
+1196.0,Elijah Tarantino,elijah.tarantino@outlook.com,2025/01/21,$763.25,west,Completed,Monitor
+1167.0,Sneha Taylor,sneha.taylor@gmail.com,invalid_date,$743.78,NORTH,  Cancelled ,Smartphone
+1273.0,ananya anderson,ananya.anderson@mail.com,21/12/2025,87,  North ,Completed,Mouse
+1179.0,Charlie Wright,CHARLIE.WRIGHT@GMAIL.COM,2025-05-29,$143.28,West,Completed,Keyboard
+1352.0,victor stark,victor.stark@outlook.com,2024-12-02,  540.53 ,West,completed,Smartwatch
+1090.0,Ananya Stark,ananya.stark@mail.com,2025/02/19,159.61,East,Pending,Keyboard
+1355.0,Yara Darling,YARA.DARLING@GMAIL.COM,05/09/2025,889,  South ,CANCELLED,Monitor
+1202.0,quentin darling,quentin.darling@gmail.com,2025/07/27,92.11,  East ,Pending,Keyboard
+1450.0,tony green,tony.green@gmail.com,20/12/2024,409.85,North,Processing,Printer
+1186.0,,yara.darling@company.org,10-31-2025,868.33,South,CANCELLED,Smartphone
+1096.0,Pamela Stark,pamela.stark@mail.com,07/11/2025,$470.45,south,Processing,Tablet
+1363.0,KEVIN LEE,kevin.lee@mail.com,03/07/2025,  727.89 ,South,Pending,Smartphone
+1264.0,Pamela Curtis,pamela.curtis@example.com,2024/06/25,$185.04,SOUTH,COMPLETED,Keyboard
+1142.0,FIONA SHARMA,fiona.sharma@outlook.com,2024-01-12,713.75,north,Completed,Monitor
+1190.0,NOAH JOHNSON,noah.johnson@outlook.com,18/06/2025,2165.05,WEST,Processing,Laptop
+1079.0,Julia Miller,julia.miller@example.com,10-24-2024,  423.44 ,SOUTH,Cancelled,Tablet
+1316.0,ZACK GALLAGHER,zack.gallagher@example.com,2024-08-01,456,South,PROCESSING,Tablet
+1372.0,Nina Brown,NINA.BROWN@MAIL.COM,2024-13-45,$30.44,North,processing,Mouse
+1250.0,Bob Beesly,bob.beesly@outlook.com,2025/12/20,96.85,West,Pending,
+1441.0,,,2024-08-24,221.53,WEST,CANCELLED,Headphones
+1385.0,Hannah Curtis,hannah.curtis@company.org,"October 10, 2025","$1,175.09",  South ,completed,Smartphone
+1367.0,Olivia Beesly, olivia.beesly@outlook.com ,23/05/2024,$189.10,north,Pending,Keyboard
+1468.0,Steve Rogers,STEVE.ROGERS@EXAMPLE.COM,25/08/2025,101,North,Processing,Keyboard
+1144.0,Kevin Nair,kevin.nair@mail.com,2024-02-24,930.29,east,Cancelled,Monitor
+1249.0,  Ursula Stark ,URSULA.STARK@COMPANY.ORG,,  846.01 ,North,PROCESSING,Tablet
+1211.0,Charlie Lee,charlie.lee@gmail.com,,,South ,pending,Monitor
+1356.0,Vikram Wright,vikram.wright@mail.com,04/06/2025,249.71,South,Cancelled,Printer
+1028.0,Julia Nair,julia.nair@mail.com,"Jun 18, 2025",  145.10 ,West,Cancelled,Keyboard
+1345.0,,elijah.white@mail.com,2025-07-19,$63.53,North,  Pending ,
+1258.0,Steve Tarantino,steve.tarantino@mail.com,2024-02-04,362.57,South ,completed,Smartphone
+1164.0,Kevin Lee, kevin.lee@mail.com ,"December 13, 2025",  77.34 ,WEST,Processing,Headphones
+1137.0,Emma Beesly,EMMA.BEESLY@COMPANY.ORG,TBD,381.37,East,Pending,Smartwatch
+1461.0,priya anderson,,2024-12-21,1748,west,cancelled,Laptop
+1284.0,Vikram Lee,vikram.lee@gmail.com,2025-03-03,202,West ,Completed,
+1188.0,Quentin Palmer ,quentin.palmer@company.org,2025/02/19,2545,East ,Pending,Laptop
+1155.0,Oscar Thomas,oscar.thomas@gmail.com,2025-06-03,  342.63 ,South,Processing,Headphones
+1228.0,,IAN.STARK@COMPANY.ORG,18/05/2024,276.24,South,Completed,Headphones
+1113.0,Bob Sharma,,"November 24, 2025",577.32,East,Processing,Monitor
+1429.0,James Sharma ,james.sharma@outlook.com,2024-05-14,,  North ,Processing,Mouse
+1254.0,Mia Smith,mia.smith@gmail.com,2025-05-11,131,East,Cancelled,Printer
+1106.0,PAMELA WRIGHT,PAMELA.WRIGHT@EXAMPLE.COM,2024-10-01,$306.28,North,Cancelled,Headphones
+1455.0,Emma Taylor, emma.taylor@gmail.com ,2024-09-28,133.63,South,Processing,Printer
+1279.0,Quentin Darling,QUENTIN.DARLING@MAIL.COM,2024/07/29,,East,Pending,Laptop
+1451.0,PRIYA ISAAC,,2024-03-31,108.86,  North ,Completed,Mouse
+1063.0,Xavier Smith,xavier.smith@gmail.com,2024-11-12,443,South,Pending,Monitor
+1349.0,  Mia Mehta ,mia.mehta@mail.com,"September 05, 2025",1652.16,,Completed,Laptop
+1204.0,Emma Taylor,EMMA.TAYLOR@OUTLOOK.COM,2024-06-20,$962.58,East ,Completed,Laptop
+1414.0,Ian Mehta ,ian.mehta@company.org,2024-10-28,"$2,014.51",East,Cancelled,Laptop
+1150.0,  Rohan Simone , rohan.simone@outlook.com ,"May 11, 2025",109.42,South,Processing,Mouse
+1126.0,noah palmer,noah.palmer@outlook.com,2024-03-15,$315.17,North ,Processing,Smartphone
+1339.0,Aarav Patel,,01-19-2025,$357.07,,Processing ,Smartphone
+1161.0,George Lee,george.lee@gmail.com,"April 26, 2024",$215.35,,Pending,Smartwatch
+1023.0,Steve Beesly,steve.beesly@gmail.com,2024-12-09,$132.23,west,Pending,Printer
+1145.0,Bob Simone,bob.simone@mail.com,2025-10-15,$820.93,West,Cancelled,Smartphone
+1093.0,aarav palmer,aarav.palmer@mail.com,"Oct 18, 2025",  537.01 ,  West ,Processing,Tablet
+1315.0,Ananya Green,,2025-11-04,$2077.96,East ,Pending,Laptop
+1421.0,julia gallagher,JULIA.GALLAGHER@GMAIL.COM,2024-05-10,517.35,west,processing,Tablet
+1392.0,Ananya Verma,ananya.verma@gmail.com,2025/10/09,$16.33,North,Pending,Mouse
+1040.0,Yara Roberts,yara.roberts@outlook.com,2024-02-07,  115.02 ,West,Processing,Mouse
+1407.0,Liam Palmer, liam.palmer@mail.com ,2025/08/28,$122.58,North,  Pending ,Headphones
+1128.0,Wendy Tarantino,wendy.tarantino@mail.com,2025-01-15,$167.92,North,Processing,Keyboard
+1008.0,Quentin Nair,quentin.nair@mail.com,"July 06, 2025",728.97,East,Processing,Monitor
+1024.0,Yara Thomas,yara.thomas@example.com,2024-12-26,$968.10,West,Pending,Tablet
+1449.0,Sophia Verma ,SOPHIA.VERMA@MAIL.COM,2025-08-13,,  North ,Cancelled,Laptop
+1275.0,Nina Isaac,NINA.ISAAC@GMAIL.COM,12-27-2024,$372.09,North,Processing,Printer
+1212.0,XAVIER GALLAGHER,XAVIER.GALLAGHER@MAIL.COM,10/06/2024,invalid,North,pending,Mouse
+1377.0,Pamela Beesly,pamela.beesly@outlook.com,02-05-2024,88,South,Processing ,Mouse
+1006.0,Victor Lee,victor.lee@gmail.com,2025-03-21,  2703.01 ,East ,Pending,Laptop
+1302.0,Charlie Scott,CHARLIE.SCOTT@MAIL.COM,2024-10-06,$178.99,south,Completed ,Keyboard
+1048.0,Rachel Brown,rachel.brown@gmail.com,10/08/2024,$838.70,East,Cancelled,Monitor
+1409.0,Hannah Miller, hannah.miller@example.com ,2025/11/30,,EAST,Cancelled,Headphones
+1122.0,Quentin Gallagher,quentin.gallagher@gmail.com,,58.64,South,completed,Headphones
+,,,,,,,
+1224.0,Steve Johnson,steve.johnson@gmail.com,"December 11, 2025",,SOUTH,Pending,Keyboard
+1176.0,VIKRAM JOHNSON,VIKRAM.JOHNSON@EXAMPLE.COM,,876.46,South ,Cancelled,Monitor
+1100.0,elijah beesly,elijah.beesly@outlook.com,2025/07/17,,West,Cancelled,Mouse
+1430.0,FIONA WHITE,fiona.white@example.com,2025-04-10,$56.49,East,Completed,Keyboard
+1189.0,victor anderson,victor.anderson@company.org,2025-08-27,$546.92,South,PROCESSING,Tablet
+1425.0,Charlie Palmer,charlie.palmer@company.org,2024-06-13,  811.91 ,  East ,cancelled,Tablet
+1423.0,Ian Rogers,,"May 27, 2024",  488.73 ,South,Pending,Printer
+1060.0,Evan Gallagher, evan.gallagher@company.org ,31/08/2025,$398.56,North,Pending,Smartwatch
+1426.0,Olivia Wright,olivia.wright@outlook.com,2025-05-03,$944.53,east,,Tablet
+1282.0,Wendy Stark,wendy.stark@outlook.com,2025-07-28,475.93,West,processing,Smartwatch
+1422.0,Oscar Verma,oscar.verma@example.com,"August 17, 2025",331,south,Pending,Printer
+1338.0,Aarav Smith,aarav.smith@company.org,20/11/2024,,,Pending,Smartphone
+1065.0,Elijah Taylor,elijah.taylor@outlook.com,"October 15, 2024",$310.98,SOUTH,  Pending ,Printer
+1457.0,kevin simone,kevin.simone@gmail.com,2025-10-14,$168.11,,Pending,Keyboard
+1199.0,,elijah.curtis@example.com,"June 22, 2025",$571.03,East,Pending,Smartwatch
+1408.0,Liam Nair,liam.nair@example.com,2024-11-07,47.26,West,Completed,Mouse
+1247.0,yara wright,yara.wright@gmail.com,"August 01, 2024",905.88,East,Pending,Tablet
+1447.0,EMMA VANCE,,2024-01-31,$64.38,South,Cancelled,Mouse
+1010.0,  Zack Sharma , zack.sharma@example.com ,2024-09-11,279.45,East,Completed,Printer
+1195.0,Fiona Rogers,FIONA.ROGERS@COMPANY.ORG,2025-08-19,$69.13,  West ,Completed,Keyboard
+1312.0,Ian White,ian.white@gmail.com,01-04-2025,$201.04,,  Processing ,Keyboard
+1393.0,George Patel,george.patel@example.com,,  1526.97 ,West,COMPLETED,Laptop
+1122.0,Quentin Gallagher,quentin.gallagher@gmail.com,,58.64,South,completed,Headphones
+1014.0,tony miller,tony.miller@mail.com,2024-09-27,"$1,116.66",east,,Smartphone
+1029.0,SNEHA SIMONE,sneha.simone@gmail.com,2024-09-21,133.38,South,Processing,Keyboard
+1011.0,Nina Kapoor,nina.kapoor@example.com,17/06/2024,439,West,Processing,Tablet
+1117.0,Sneha Lee ,SNEHA.LEE@COMPANY.ORG,2024-04-26,429.31,NORTH,Processing,Printer
+1156.0,  Victor Darling ,victor.darling@gmail.com,2025-08-22,  817.59 ,North,Pending,Smartphone
+1245.0,  Noah Gallagher ,noah.gallagher@outlook.com,2025-08-04,$166.69,West,Pending,Smartwatch
+1221.0,YARA PRINCE, yara.prince@gmail.com ,2025-06-20,$325.97,South,Processing ,Printer
+1180.0,  Xavier Johnson ,xavier.johnson@company.org,2025-07-22,710.56,North,Cancelled,Laptop
+1333.0,Emma Kapoor,EMMA.KAPOOR@GMAIL.COM,21/08/2025,1097,WEST,PROCESSING,Tablet
+1314.0,rachel simone,rachel.simone@company.org,05/01/2024,$189.91,west,Cancelled,Headphones
+1260.0,,,2025/09/20,$463.39,North,CANCELLED,
+1438.0,Priya Verma,priya.verma@gmail.com,2025/11/06,771,North ,Completed,Tablet
+1357.0,Pamela Kapoor,pamela.kapoor@mail.com,09/11/2024,$714.23,East,Completed,Tablet
+1054.0,Elijah Isaac, elijah.isaac@outlook.com ,"Jul 28, 2025",  110.50 ,East,cancelled,Printer
+1022.0,IAN ANDERSON,ian.anderson@company.org,2025/07/26,414,WEST,  Processing ,Smartwatch
+1139.0,Wendy Roberts,wendy.roberts@company.org,"July 11, 2024",$380.22,North,pending,Smartwatch
+1067.0,Vikram Curtis, vikram.curtis@outlook.com ,2025/04/04,$320.90,South,Processing,
+1246.0,HANNAH VANCE,hannah.vance@outlook.com,"April 17, 2025",174.75,South,PROCESSING,Keyboard
+1283.0,Yara Gallagher,yara.gallagher@example.com,2025/02/23,105.83,South,Processing,Keyboard
+1042.0,Steve Vance,steve.vance@gmail.com,2025-03-17,265,South,completed,Printer
+1314.0,rachel simone,rachel.simone@company.org,05/01/2024,$189.91,west,Cancelled,Headphones
+1307.0,rohan curtis,rohan.curtis@example.com,2025-02-14,$86.18,South,PENDING,Keyboard
+1214.0,Ananya Johnson,ananya.johnson@company.org,"January 23, 2025",2001.44,South,completed,Laptop
+1419.0,,YARA.LEE@OUTLOOK.COM,,"$1,352.11",north,Completed,Smartphone
+1178.0,Julia Smith,julia.smith@outlook.com,2024-12-05,,North,  Pending ,Smartphone
+1019.0,Evan Sharma,EVAN.SHARMA@COMPANY.ORG,2024/11/17,"$1,091.73",east,Cancelled,Smartphone
+1389.0,  Kevin Smith ,kevin.smith@company.org,2025-02-05,595,,Cancelled,Smartwatch
+1289.0,George Lee,george.lee@company.org,2024/07/29,322.28,North,,Monitor
+,,,,,,,
+1253.0,Diana Sharma,diana.sharma@company.org,12/01/2024,462.42,East,Cancelled,Printer
+1121.0,Ian White,ian.white@gmail.com,"November 29, 2025",909,West,Pending,Laptop
+1032.0,VIKRAM LEE,vikram.lee@example.com,14/02/2025,  1018.63 ,East,Pending,Laptop
+1340.0,George Beesly ,george.beesly@company.org,"October 29, 2025",,SOUTH,Pending,Keyboard
+1169.0,,ananya.scott@gmail.com,"April 20, 2024",  2645.92 ,NORTH,Processing,Laptop
+1281.0,Michael Isaac,michael.isaac@gmail.com,2024-07-19,440,North ,Processing,Printer
+1457.0,kevin simone,kevin.simone@gmail.com,2025-10-14,$168.11,,Pending,Keyboard
+1454.0,Ian Isaac ,ian.isaac@gmail.com,"Jan 29, 2025",,North,pending,Printer
+1031.0,Michael Rogers,michael.rogers@mail.com,2025-01-04,"$2,186.84",North ,cancelled,Laptop
+1172.0,steve nair,STEVE.NAIR@EXAMPLE.COM,2025-06-19,331,South,Pending ,Tablet
+1054.0,Elijah Isaac, elijah.isaac@outlook.com ,"Jul 28, 2025",  110.50 ,East,cancelled,Printer
+1134.0,Tony Brown,tony.brown@mail.com,2024-12-01,925.67,north,CANCELLED,Monitor
+1216.0,FIONA ANDERSON, fiona.anderson@example.com ,2025/01/04,940,NORTH,Cancelled,Tablet
+1174.0,,sophia.scott@mail.com,28/10/2024,,North,Processing,Smartphone
+1017.0,Charlie Thomas,CHARLIE.THOMAS@MAIL.COM,"July 23, 2024",  287.84 ,South,Pending,Smartwatch
+1129.0,  George Lee ,george.lee@mail.com,2025-06-05,1213.56,  West ,  Pending ,Laptop
+1335.0,sneha johnson,sneha.johnson@example.com,2025-07-14,1576.91,  West ,Processing,Laptop
+1135.0,oscar curtis, oscar.curtis@mail.com ,14/02/2025,$940.56,,Completed,Smartphone
+1242.0,vikram stark, vikram.stark@gmail.com ,"May 26, 2024",$1204.35,South,Completed,Smartphone
+1462.0,PRIYA VANCE,,2024-02-21,116,South ,Cancelled,Mouse
+1057.0,Wendy Wright,wendy.wright@outlook.com,13/02/2024,  562.16 ,West,Processing,Smartwatch
+1387.0,Ian Isaac,ian.isaac@example.com,2025-02-08,  271.64 ,EAST,processing,Smartwatch
+1448.0,,yara.rogers@company.org,05/08/2024,917,North,processing,Smartphone
+1030.0,Vikram Vance,vikram.vance@outlook.com,2025-07-17,$250.04,north,Cancelled,Smartwatch
+1428.0,Aarav Miller,aarav.miller@company.org,2024-06-02,  629.26 ,North,pending,Tablet
+1205.0,MIA ROBERTS,MIA.ROBERTS@EXAMPLE.COM,11-01-2025,$478.43,East,Pending,Tablet
+1160.0,Diana Prince,diana.prince@example.com,"October 31, 2025",2148.47,West,Cancelled,Laptop
+1059.0,Laura White,,"July 31, 2025",  446.94 ,  East ,Cancelled,Smartwatch
+1313.0,Charlie Thomas,charlie.thomas@gmail.com,"June 16, 2024",  304.42 ,West,Cancelled ,Tablet
+1266.0,Alice Johnson,alice.johnson@mail.com,"April 01, 2024",  106.16 ,west,Pending,Keyboard
+1124.0,Mia Taylor, mia.taylor@mail.com ,03-29-2024,310.88,West,Processing,Headphones
+1295.0,Rohan Patel,rohan.patel@outlook.com,29/03/2025,1071,  East ,Pending,Laptop
+1274.0,victor prince,victor.prince@company.org,21/11/2025,933.03,North,pending,Laptop
+1039.0,Liam Green,liam.green@example.com,"October 16, 2024",,West,Processing,Smartwatch
+1148.0,Mia Mehta,mia.mehta@example.com,2025-02-28,1317.42,NORTH,  Cancelled ,Smartphone
+1081.0,Mia Lee,MIA.LEE@MAIL.COM,09/04/2024,79.15,South,Processing,Mouse
+1433.0,James White,JAMES.WHITE@MAIL.COM,"December 20, 2025",$606.21,South ,pending,Smartphone
+1184.0,Sophia Rogers,sophia.rogers@mail.com,20/04/2025,736.46,SOUTH,PENDING,Smartphone
+1361.0,PRIYA KAPOOR,priya.kapoor@company.org,2024-11-02,"$1,891.91",South,Cancelled,Laptop
+1200.0,Quentin Beesly,quentin.beesly@gmail.com,"Apr 27, 2025",57.08,South,Cancelled,Mouse
+1129.0,  George Lee ,george.lee@mail.com,2025-06-05,1213.56,  West ,  Pending ,Laptop
+1149.0,victor beesly,victor.beesly@example.com,05-01-2025,  17.33 ,East,  Processing ,Mouse
+1115.0,Mia Gallagher,mia.gallagher@mail.com,2024-11-16,47.81,South,Processing,Keyboard
+1012.0,Liam Gallagher,liam.gallagher@mail.com,2024/03/11,$490.91,South,completed,Monitor
+1170.0,Laura Palmer,LAURA.PALMER@MAIL.COM,16/04/2024,72.97,South,Cancelled ,Mouse
+1277.0,BOB ROGERS,bob.rogers@mail.com,2024-03-05,822.91,East,cancelled,Monitor
+1308.0,aarav darling,aarav.darling@mail.com,02-06-2025,$195.97,  South ,Processing,Monitor
+1027.0,Elijah Verma,elijah.verma@outlook.com,2024-07-22,258,NORTH,Completed,Monitor
+1119.0,LIAM MILLER,liam.miller@mail.com,02-25-2025,$194.07,South,CANCELLED,Keyboard
+1256.0,Vikram Isaac,vikram.isaac@outlook.com,"November 30, 2025",246.06,West,Processing,Smartwatch
+1061.0,rohan taylor,ROHAN.TAYLOR@COMPANY.ORG,2025/06/19,$57.88,WEST,COMPLETED,Mouse
+1052.0,olivia simone,,04-07-2025,505.04,west,Cancelled,Tablet
+1153.0,Wendy Anderson,wendy.anderson@gmail.com,11/08/2024,429.72,North,Cancelled,Printer
+1265.0,,elijah.curtis@gmail.com,"August 06, 2024",$160.78,SOUTH,,Headphones
+1401.0,Liam Lee ,liam.lee@outlook.com,2024/01/15,2200,East,completed,Laptop
+1066.0,,liam.roberts@outlook.com,04-03-2024,  808.86 ,North,Processing,Monitor
+1041.0,NOAH VERMA, noah.verma@gmail.com ,"October 03, 2025",$538.74,North,Cancelled ,Smartwatch
+1292.0,Alice White ,alice.white@example.com,09/02/2025,431.14,NORTH,Pending,Smartphone
+1446.0,Sophia Stark,,"Jul 29, 2024",,EAST,completed,Smartwatch
+1193.0,Diana Hart,DIANA.HART@OUTLOOK.COM,2025-10-13,1205.58,West,Cancelled,Smartphone
+1321.0,Pamela Nair, pamela.nair@company.org ,2024-07-14,191.12,North,PENDING,Smartwatch
+1219.0,Nina Patel,nina.patel@example.com,"December 07, 2025",304.51,South,Processing,Printer
+1470.0,Evan Thomas,,2025/04/28,  247.37 ,East,Cancelled,Headphones
+1035.0,PRIYA PATEL,priya.patel@company.org,2024-09-13,  920.67 ,North ,Cancelled,Monitor
+1411.0,Priya Wright ,PRIYA.WRIGHT@OUTLOOK.COM,05/03/2025,$416.35,east,Pending,Printer
+1071.0,Sneha Darling,sneha.darling@company.org,"September 30, 2024",271.03,South,Cancelled,Tablet
+1287.0,Olivia Lee,olivia.lee@outlook.com,04-16-2025,  1200.73 ,West,Cancelled,Smartphone
+1317.0,rachel nair,rachel.nair@example.com,"March 08, 2025",196.28,North,processing,Headphones
+1183.0,Ian Scott,IAN.SCOTT@GMAIL.COM,2025-10-03,  1281.32 ,NORTH,PROCESSING,Smartphone
+1181.0,olivia anderson,OLIVIA.ANDERSON@COMPANY.ORG,2024-03-15,$575.76,West ,Cancelled,Smartphone
+1257.0,,,2024/09/18,615,SOUTH,Pending,Tablet
+1243.0,Tony Smith,tony.smith@company.org,2024/11/15,$427.08,East,processing,Monitor
+1424.0,James Hart,james.hart@example.com,30/05/2024,$569.55,,Pending,Smartphone
+1293.0,,rachel.kapoor@gmail.com,2025/05/02,1088.77,,Completed,Tablet
+1107.0,James Patel,james.patel@outlook.com,2024-01-13,901,South,pending,Tablet
+1427.0,Michael Scott,michael.scott@example.com,2024-09-03,1884,North,Completed ,Laptop
+1098.0,MICHAEL SIMONE,michael.simone@outlook.com,08-01-2024,  49.87 ,  South ,COMPLETED,Mouse
+1255.0,laura brown,,"Mar 27, 2024",342,,pending,Headphones
+1467.0,bob taylor,bob.taylor@outlook.com,02-26-2024,,EAST,  Processing ,Keyboard
+1329.0,steve mehta,STEVE.MEHTA@OUTLOOK.COM,"November 28, 2025",$165.70,East,  Cancelled ,Keyboard
+1373.0,Oscar Verma,oscar.verma@company.org,2024-11-25,835.70,South,  Pending ,Laptop
+1374.0,Priya Palmer,priya.palmer@company.org,2024-09-11,$584.51,,Cancelled,Smartwatch
+1350.0,Elijah Curtis,elijah.curtis@company.org,19/09/2024,467.82,South,Completed,Smartwatch
+1095.0,JAMES BROWN,JAMES.BROWN@OUTLOOK.COM,2025/09/04,"$1,213.94",West,PENDING,Laptop
+1175.0,Mia Stark,mia.stark@outlook.com,2025/08/09,"$1,162.43",South ,COMPLETED,Smartphone
+1037.0,Aarav Prince,aarav.prince@mail.com,14/06/2025,420,South,  Pending ,Smartwatch
+1443.0,James Lee,JAMES.LEE@EXAMPLE.COM,2024-05-25,73.40,  East ,Pending,Headphones
+1280.0,  Liam Sharma ,LIAM.SHARMA@GMAIL.COM,04-30-2025,328,West,COMPLETED,Headphones
+1291.0,IAN WHITE,ian.white@gmail.com,2024/10/22,872.72,West,cancelled,Laptop
+1209.0,GEORGE ROGERS,george.rogers@gmail.com,"May 08, 2024","$1,188.90",,Processing,Laptop
+1397.0,BOB BEESLY,BOB.BEESLY@EXAMPLE.COM,2024-10-03,1052.38,east,  Cancelled ,Smartphone
+1185.0,Oscar Wright,oscar.wright@gmail.com,2025-01-13,579,West,  Processing ,Monitor
+1003.0,Charlie Isaac,charlie.isaac@gmail.com,03-22-2024,718.14,East,Cancelled,Smartphone
+1072.0,priya green,priya.green@example.com,2024/03/17,  526.98 ,,PENDING,Tablet
+1466.0,  Diana Simone ,,2024/05/27,  185.47 ,South,cancelled,Smartwatch
+1018.0,,quentin.palmer@company.org,2024-09-28,511,west,Completed,Tablet
+1105.0,Fiona Vance,fiona.vance@example.com,10/04/2024,675,West ,Cancelled,Smartphone
+1050.0,,bob.palmer@gmail.com,2024-02-23,673,West,Cancelled,Tablet
+1343.0,Alice Palmer,alice.palmer@outlook.com,07-23-2025,485.98,,processing,Smartwatch
+1323.0,  Wendy Taylor ,wendy.taylor@outlook.com,2024-01-22,541.32,South,  Cancelled ,Monitor
+1013.0,  Ursula Wright ,ursula.wright@example.com,2025/04/14,$380.59,East,,Smartphone
+1299.0,Elijah Kapoor,ELIJAH.KAPOOR@MAIL.COM,"October 01, 2025",1089.48,East,Processing,Smartphone
+1045.0,Ian Gallagher,ian.gallagher@gmail.com,"November 30, 2024",112,East,CANCELLED,Headphones
+1099.0,,tony.tarantino@gmail.com,06-09-2025,free,  East ,Cancelled,Smartwatch
+1405.0,  Kevin Scott ,kevin.scott@outlook.com,,640.16,South,Processing,Tablet
+1415.0,James Simone,JAMES.SIMONE@OUTLOOK.COM,2024-08-13,  627.88 ,West,pending,Monitor
+1271.0,  Emma White ,,28/08/2025,,South,Processing,Smartwatch
+1417.0,Alice Brown,alice.brown@mail.com,"September 11, 2024",52.81,NORTH,Completed ,Keyboard
+1223.0,MICHAEL PATEL,michael.patel@gmail.com,2025/08/31,,west,Processing,Keyboard
+1083.0,,SOPHIA.ISAAC@EXAMPLE.COM,20/08/2025,351.61,West,Pending,Printer
+1380.0,,aarav.taylor@company.org,04-21-2024,$68.73,North,Cancelled,Headphones
+1104.0,Evan Green,evan.green@company.org,2025/07/31,$374.36,South,  Processing ,Headphones
+1116.0,, rohan.prince@gmail.com ,10/01/2024,$807.72,West,Processing,Monitor
+1147.0,Rohan Palmer,rohan.palmer@mail.com,"August 04, 2024",$55.36,West,PENDING,Headphones
+1348.0,James Taylor, james.taylor@example.com ,02/10/2025,,,COMPLETED,Smartphone
+1225.0,  Kevin Prince ,kevin.prince@gmail.com,"July 24, 2024",35,North,cancelled,Keyboard
+1252.0,Noah Darling, noah.darling@example.com ,2024/02/08,28.01,North,Cancelled,Mouse
+1130.0,  Xavier Lee ,xavier.lee@company.org,11-20-2025,120.35,North ,  Completed ,Headphones
+1101.0,,alice.mehta@mail.com,2025-10-07,43.29,East,processing,Headphones
+1103.0,  Zack Verma ,,19/07/2025,"$2,175.97",west,Cancelled,Laptop
+1285.0,  Quentin Hart ,quentin.hart@company.org,2024-02-29,$541.59,South,Cancelled,Smartwatch
+1294.0,Ursula Roberts,ursula.roberts@gmail.com,,1027.19,WEST,Pending,Smartphone
+1327.0,michael taylor,michael.taylor@outlook.com,2024-01-07,283.83,North,Processing,Smartwatch
+1069.0,evan vance,evan.vance@mail.com,2025/11/03,30.34,,PENDING,Mouse
+1194.0,laura white, laura.white@outlook.com ,2024-01-11,$214.40,south,,Printer
+1231.0,  Priya Kapoor ,priya.kapoor@example.com,"September 14, 2025",848.18,North,Processing,Tablet
+1358.0,  Ursula Green ,,2024-01-26,$384.53,North,COMPLETED,Monitor
+1056.0,STEVE WHITE,steve.white@company.org,2025-11-14,484.35,North,PENDING,Monitor
+1165.0,charlie wright,charlie.wright@gmail.com,2025-11-01,407.01,South ,Cancelled,Printer
+1090.0,Ananya Stark,ananya.stark@mail.com,2025/02/19,159.61,East,Pending,Keyboard
+1119.0,LIAM MILLER,liam.miller@mail.com,02-25-2025,$194.07,South,CANCELLED,Keyboard
+1016.0,George Vance,george.vance@company.org,"Feb 20, 2025",$373.27,South ,  Pending ,Headphones
+1431.0,Steve Kapoor,steve.kapoor@outlook.com,09-26-2025,198.70,East,,Headphones
+1324.0,Vikram Hart,,,"$1,033.76",South,Processing,Smartphone
+1311.0,James Brown,james.brown@example.com,16/09/2024,472.26,East,Completed,Tablet
+1192.0,  Nina Mehta ,nina.mehta@company.org,24/07/2025,79.30,East,PROCESSING,Mouse
+1391.0,Wendy Thomas,wendy.thomas@mail.com,2024-02-23,360.04,south,Processing,Printer
+1227.0,Yara Smith,yara.smith@company.org,2024-10-13,118,north,Pending,Mouse
+1038.0,Hannah Anderson,hannah.anderson@example.com,"October 25, 2025",$567.67,East,Processing ,Smartwatch
+1384.0,Olivia Anderson ,OLIVIA.ANDERSON@MAIL.COM,"Apr 01, 2025",$438.07,South,Completed,Smartwatch
