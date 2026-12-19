@@ -37,7 +37,7 @@ Cleaned and prepared a messy 500-row sales dataset (`messy_sales_data_500_rows.c
 
 ## Tech Stack
 * Python
-* Pandas & NumPy
+* Pandas
 * Google Colab
 
 ## Author
