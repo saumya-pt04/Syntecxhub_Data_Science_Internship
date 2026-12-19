@@ -41,4 +41,4 @@ Cleaned and prepared a messy 500-row sales dataset (`messy_sales_data_500_rows.c
 * Google Colab
 
 ## Author
-**Saumya Patel** — [GitHub](https://github.com/saumya-pt04) | B.Tech CSE (AI & Data Science), Marwadi University
+**Saumya Patel** — [GitHub](https://github.com/saumya-pt04) | B.Tech Computer Engineering, Marwadi University
