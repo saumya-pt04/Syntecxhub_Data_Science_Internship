@@ -1,0 +1,3 @@
+Interpretation — Task 2, Project 2 (Statistical Plots & Distribution Analysis):
+
+Both Sales and Profit in the Sample - Superstore dataset are heavily right-skewed with wide spread and substantial outliers. Sales has a much higher mean than median, driven by a long tail of high-value orders above the IQR upper fence. Profit is similarly concentrated near zero for most transactions, but exhibits extreme outliers on both sides—including large negative losses tied to heavy discounts. Grouped boxplots and KDE curves confirm that while all four regions follow a comparable central pattern, extreme high-value sales and steep profit losses occur across categories, making median and IQR more reliable summaries than mean and standard deviation for this dataset.

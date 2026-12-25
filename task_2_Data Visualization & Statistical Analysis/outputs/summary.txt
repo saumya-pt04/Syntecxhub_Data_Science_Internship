@@ -1,0 +1,12 @@
+Total Sales: $2,297,200.86
+Total Profit: $286,397.02
+Top Category: Technology ($836,154.03)
+Top Region: West ($725,457.82)
+Best Month: November 2017 ($118,447.82)
+
+Chart Choice & Formatting Notes:
+- Line charts were used for monthly, quarterly, and YoY trends to show changes over time.
+- Bar charts were used for categories and regions to allow clear side-by-side comparison.
+- Horizontal bar charts were used for Sub-Categories so long names remain readable.
+- Pie chart was used for Category revenue share because there are only 3 categories.
+- All charts include clear titles, axis labels with units ($), legends where needed, and tight layout spacing.
