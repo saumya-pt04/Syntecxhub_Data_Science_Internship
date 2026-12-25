@@ -1,15 +1,13 @@
-# Syntecxhub_Data_Science_Internship
-Data Science Internship projects completed at Syntecxhub, covering data cleaning, preprocessing, exploratory analysis, and reporting using Python and Pandas.
 # Syntecxhub Data Science Internship
 
-This repository contains my weekly Data Science internship projects completed at **Syntecxhub**, built using Python, Pandas, and Google Colab.
+This repository contains my weekly Data Science internship projects completed at **Syntecxhub**, covering data cleaning, preprocessing, exploratory data analysis, visualization, and reporting using Python, Pandas, Matplotlib, Seaborn, and Google Colab.
 
 ## Projects Overview
 
 | Task | Project | Status | Links |
 | :--- | :--- | :--- | :--- |
-| **Task 1** | Data Cleaning Utility (`messy_sales_data_500_rows.csv`) | Completed | [Folder](./Task_1_Data_Cleaning_Utility) |
-| **Task 2** | *Upcoming* | Pending | — |
+| **Task 1** | Data Cleaning Utility (`messy_sales_data_500_rows.csv`) | Completed | [Folder](./task_1_Data_Cleaning_Utility) |
+| **Task 2** | Time Series, Category Charts & Statistical Analysis (`Sample - Superstore.csv`) | Completed | [Folder](./Task_2_Data_Visualization_and_Analysis) |
 | **Task 3** | *Upcoming* | Pending | — |
 | **Task 4** | *Upcoming* | Pending | — |
 
@@ -27,7 +25,7 @@ Cleaned and prepared a messy 500-row sales dataset (`messy_sales_data_500_rows.c
 6. Added derived features (`Order_Year`, `Order_Month`) and generated summary sales metrics by region and product category.
 7. Exported the cleaned dataset (`messy_sales_data_500_rows_cleaned.csv`, `470 rows × 13 columns`).
 
-### Files in `Task_1_Data_Cleaning_Utility/`
+### Files in `task_1_Data_Cleaning_Utility/`
 * `task-1.ipynb` — Google Colab notebook with code and outputs
 * `messy_sales_data_500_rows.csv` — Raw messy dataset
 * `messy_sales_data_500_rows_cleaned.csv` — Cleaned output dataset
@@ -35,9 +33,34 @@ Cleaned and prepared a messy 500-row sales dataset (`messy_sales_data_500_rows.c
 
 ---
 
+## Task 2: Data Visualization & Statistical Analysis
+Completed both **Project 1 (Time Series & Category Charts)** and **Project 2 (Statistical Plots & Distribution Analysis)** in Google Colab using the `Sample - Superstore.csv` dataset (`9,994 rows × 21 columns`, 2014–2017).
+
+### Key Steps Performed
+* **Project 1 — Time Series & Category Charts:**
+  1. Parsed `Order Date` and plotted monthly, quarterly, and year-over-year (2014–2017) sales trend line charts.
+  2. Built bar, horizontal bar, and grouped bar charts comparing sales and profit across Categories, Top 10 Sub-Categories, and Regions.
+  3. Visualized revenue share by Category with a pie chart and exported all 8 high-resolution PNG charts (`300 DPI`) plus `summary.txt`.
+* **Project 2 — Statistical Plots & Distribution Analysis:**
+  1. Generated histograms and KDE curves for `Sales` and `Profit` to inspect distribution shapes.
+  2. Created grouped boxplots by `Region` and `Category`, along with a zoomed-in KDE comparison of `Profit` across regions.
+  3. Computed summary statistics (`mean`, `median`, `std`, `skewness`, `IQR`) and detected outliers using the IQR method, exporting 5 PNG charts (`300 DPI`) and `summary_project2.txt`.
+
+### Files in `Task_2_Data_Visualization_and_Analysis/`
+* `task-2-project-1.ipynb` — Project 1 notebook (Time Series & Category Charts)
+* `task-2-project-2.ipynb` — Project 2 notebook (Statistical Plots & Distribution Analysis)
+* `Sample - Superstore.csv` — Source dataset (`9,994` orders, 2014–2017)
+* `Internship_Report_Task_2.pdf` — Complete Task 2 internship report
+* `outputs/` — Project 1 PNG charts (`300 DPI`) & `summary.txt`
+* `outputs_project2/` — Project 2 PNG charts (`300 DPI`) & `summary_project2.txt`
+
+---
+
 ## Tech Stack
 * Python
 * Pandas
+* Matplotlib
+* Seaborn
 * Google Colab
 
 ## Author
