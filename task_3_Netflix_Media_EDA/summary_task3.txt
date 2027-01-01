@@ -1,0 +1,49 @@
+TASK 3 — PROJECT 2: NETFLIX / MEDIA DATASET EDA SUMMARY
+=========================================================
+Dataset: netflix_titles_cleaned-v2_2.csv (8789 rows, 11 columns)
+
+1. Content by Type:
+   - Movies: 6125
+   - TV Shows: 2664
+
+2. Most Frequent Genre (after splitting & exploding listed_in):
+   - International Movies (2751 titles)
+
+3. Top 10 Genres:
+genre
+International Movies        2751
+Dramas                      2425
+Comedies                    1674
+International TV Shows      1349
+Documentaries                869
+Action & Adventure           859
+TV Dramas                    762
+Independent Movies           756
+Children & Family Movies     641
+Romantic Movies              616
+
+4. Peak Content Growth & Release Years:
+   - Most titles added in a single year: 2019 (2015 titles)
+   - Most titles released in a single year: 2018 (1146 titles)
+
+5. Top 10 Release Years:
+release_year
+2018    1146
+2017    1030
+2019    1030
+2020     953
+2016     901
+2021     592
+2015     555
+2014     351
+2013     286
+2012     236
+
+6. Runtime Averages:
+   - Average Movie Runtime: 99.6 minutes (Median: 98 min)
+   - Most Common TV Show Length: 1 Season(s)
+
+7. Key Insight:
+   Movies make up the majority of the Netflix catalog, with rapid content additions peaking around 2019.
+   Exploding the multi-label genre column reveals International Movies as the dominant category, while runtime analysis
+   shows most movies cluster around 90–100 minutes and most TV shows are 1-season releases.
