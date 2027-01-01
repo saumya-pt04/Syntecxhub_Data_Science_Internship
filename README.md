@@ -1,14 +1,14 @@
 # Syntecxhub Data Science Internship
 
-This repository contains my weekly Data Science internship projects completed at **Syntecxhub**, covering data cleaning, preprocessing, exploratory data analysis, visualization, and reporting using Python, Pandas, Matplotlib, Seaborn, and Google Colab.
+This repository contains my weekly Data Science internship projects completed at **Syntecxhub**, covering data cleaning, preprocessing, exploratory data analysis (EDA), data visualization, and reporting using Python, Pandas, Matplotlib, Seaborn, and Google Colab.
 
 ## Projects Overview
 
 | Task | Project | Status | Links |
 | :--- | :--- | :--- | :--- |
 | **Task 1** | Data Cleaning Utility (`messy_sales_data_500_rows.csv`) | Completed | [Folder](./task_1_Data_Cleaning_Utility) |
-| **Task 2** | Time Series, Category Charts & Statistical Analysis (`Sample - Superstore.csv`) | Completed | [Folder](./Task_2_Data_Visualization_and_Analysis) |
-| **Task 3** | *Upcoming* | Pending | — |
+| **Task 2** | Time Series, Category Charts & Statistical Analysis (`Sample - Superstore.csv`) | Completed | [Folder](./task_2_Data%20Visualization%20%26%20Statistical%20Analysis) |
+| **Task 3** | Netflix / Media Dataset EDA (`netflix_titles_cleaned-v2_2.csv`) | Completed | [Folder](./task_3_Netflix_Media_EDA) |
 | **Task 4** | *Upcoming* | Pending | — |
 
 ---
@@ -46,7 +46,7 @@ Completed both **Project 1 (Time Series & Category Charts)** and **Project 2 (St
   2. Created grouped boxplots by `Region` and `Category`, along with a zoomed-in KDE comparison of `Profit` across regions.
   3. Computed summary statistics (`mean`, `median`, `std`, `skewness`, `IQR`) and detected outliers using the IQR method, exporting 5 PNG charts (`300 DPI`) and `summary_project2.txt`.
 
-### Files in `Task_2_Data_Visualization_and_Analysis/`
+### Files in `task_2_Data Visualization & Statistical Analysis/`
 * `task-2-project-1.ipynb` — Project 1 notebook (Time Series & Category Charts)
 * `task-2-project-2.ipynb` — Project 2 notebook (Statistical Plots & Distribution Analysis)
 * `Sample - Superstore.csv` — Source dataset (`9,994` orders, 2014–2017)
@@ -56,12 +56,30 @@ Completed both **Project 1 (Time Series & Category Charts)** and **Project 2 (St
 
 ---
 
+## Task 3: Netflix / Media Dataset EDA (Project 2)
+Explored the cleaned Netflix catalog dataset (`netflix_titles_cleaned-v2_2.csv`, `8,789 rows × 10 columns`, **0 nulls**, **0 duplicates**, and **0 `'Unknown'` countries**) in Google Colab.
+
+### Key Steps Performed
+1. Preprocessed the raw Kaggle dataset (`netflix_titles.csv`): dropped unnecessary columns (`show_id`, `director`, `cast`, `description`), removed 17 rows with missing `date_added`/`rating`/`duration`, removed 1 duplicate row, extracted `year_added` & `month_added`, and imputed 829 missing `country` values using group-based mode imputation by `(type, listed_in)`.
+2. Extracted numeric runtimes from `duration` (minutes for Movies, seasons for TV Shows) and checked distribution shapes.
+3. Split and exploded the multi-label `listed_in` genre column so every genre is counted accurately.
+4. Visualized content distribution by `type`, Top 10 genres, content growth over time (`year_added`), Top 10 release years, release year histogram, runtime distributions, content ratings, and Top 10 content-producing countries.
+5. Exported 7 high-resolution PNG charts (`300 DPI`) and `summary_task3.txt`.
+
+### Files in `task_3_Netflix_Media_EDA/`
+* `task-3-project-2.ipynb` — Google Colab notebook with code and outputs
+* `netflix_titles_cleaned-v2_2.csv` — Cleaned Netflix dataset (`8,789 rows × 10 columns`)
+* `outputs_task3/` — 7 PNG charts (`300 DPI`) & `summary_task3.txt`
+
+---
+
 ## Tech Stack
 * Python
 * Pandas
+* NumPy
 * Matplotlib
 * Seaborn
 * Google Colab
 
 ## Author
-**Saumya Patel** — [GitHub](https://github.com/saumya-pt04) | B.Tech Computer Engineering, Marwadi University
+**Saumya Patel** — [GitHub](https://github.com/saumya-pt04) | B.Tech Computer Science & Engineering (AI & Data Science), Marwadi University
